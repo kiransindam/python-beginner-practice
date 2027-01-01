@@ -7,10 +7,11 @@ created while learning Python programming step by step.
 ## 📚 Learning Progress
 
 ### Day 1 – Python Basics
-- `about_me.py` - User input and string formatting.
+- `about.py` - User input and string formatting.
 - `calculator.py` - Basic arithmetic operations.
 - `grade.py` - Grade calculation using if-elif-else.
 - `table.py` - Multiplication table using for loops.
+- `hello.py` -  Print Hello world start for Programming languages.
 
 ### Day 3 – Marks Manager
 - `marks.py` - Student marks management.
@@ -45,13 +46,13 @@ created while learning Python programming step by step.
 3. Run any Python file:
 
    ```bash
-   python day-01/about_me.py
+   python about.py
    ```
 
    Example:
 
    ```bash
-   python day-03/marks.py
+   python marks.py
    ```
 
 ## 🎯 Learning Goals
@@ -63,12 +64,6 @@ created while learning Python programming step by step.
 - Understand lists and built-in functions.
 - Build problem-solving skills.
 
-## 📈 Progress Tracker
-
-- [x] Day 1 – Python Basics
-- [x] Day 3 – Marks Manager
-- [ ] Day 4 – Coming Soon
-- [ ] Day 5 – Coming Soon
 
 ## 👨‍💻 Author
 
